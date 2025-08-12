@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import axios from 'axios';
+import axios from '../api';
 import { jwtDecode } from 'jwt-decode'; // Import jwt-decode
 import { Container, Box, Typography, TextField, Button } from '@mui/material';
 import { useNotification } from '../context/NotificationContext';

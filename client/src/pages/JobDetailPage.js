@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import axios from 'axios';
+import axios from '../api';
 import { useParams, useLocation } from 'react-router-dom';
 import { Container, Typography, Box, CircularProgress } from '@mui/material';
 

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import axios from 'axios';
+import axios from '../api';
 import { Container, Typography, Card, CardContent, Box, CircularProgress, Grid, Button } from '@mui/material';
 import { useNotification } from '../context/NotificationContext';
 
